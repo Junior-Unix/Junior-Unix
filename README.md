@@ -86,6 +86,9 @@ Cartão de estatísticas servido em C no Azure — em implantação.
 }
 ```
 
+### Cadernos
+Meus cadernos resolvidos da PUCPR, para consulta e download: [Cadernos PUCPR](https://1drv.ms/f/c/ee73e918ed2e7285/IgDJ6WrXdLybT60cdQpsQSAsATibhKV6NloStUU_PEppzvA)
+
 ### Projetos em destaque
 - 🛒 **Developer** — projetos de desenvolvimento (loja em C + Docker)
 - 🧮 **EMA151 — Pensamento Computacional** — PUCPR
