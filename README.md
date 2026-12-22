@@ -49,6 +49,15 @@
 - 📚 **Física** — Halliday, Resnick & Walker, *Fundamentos de Física*
 - 📚 **Didática** — José Carlos Libâneo, *Didática Geral*
 
+### Trajetória acadêmica — Licenciatura em Matemática (PUCPR)
+**1º período (2024/1):** EFI135A Resolução de Problemas de Física (Prof. Dr. Edival De Morais) · EQU149 Matemática Essencial (Prof. Dr. Eduardo Quadros Da Silva) · EQU151 Química Aplicada (Prof. Dr. Clayton Fernandes De Souza)
+**2º período (2024/2):** EMA126A Geometria Analítica (Prof. Dr. Edival De Morais) · EQU136 Estatística Descritiva e Inferencial (Prof. Dr. Mozart Goncalves) · EQU144A Cálculo Diferencial de Uma Variável (Prof. Dr. Eduardo Quadros Da Silva)
+**3º período (2025/1):** EFI134A Análise Combinatória e Probabilidade (Prof. Dr. Mozart Goncalves) · EMA127A Geometria Euclidiana (Prof. Dr. Eduardo Quadros Da Silva) · EMA129A Metodologia do Ensino de Matemática (Prof. Dr. Eduardo Quadros Da Silva) · EMA151 Pensamento Computacional (Prof. Dr. Mozart Goncalves)
+**4º período (2025/2):** EFI111A Física Básica I (Profa. Dra. Angela Cristina Cararo) · EMA102A Álgebra Linear (Prof. Dr. Mozart Goncalves) · EMA145A Teoria de Conjuntos e Lógica Elementar (Prof. Dr. Cristian Schmidt) · EQU147A Cálculo Integral de Uma Variável (Prof. Dr. Eduardo Quadros Da Silva)
+**5º período (2026/1):** EFI112A Física Básica II (Profa. Dra. Angela Cristina Cararo) · EMA108A Cálculo de Várias Variáveis (Prof. Dr. Mozart Goncalves) · EMA116A Equações Diferenciais (Prof. Dr. Eduardo Quadros Da Silva) · EMA146A Fundamentos de Aritmética (Prof. Dr. Cristian Schmidt)
+**6º período:** EFI113A Física Básica III · EMA111A Cálculo Vetorial · EMA152 Relações e Funções
+**7º período (a cursar):** EMA147A Fundamentos de Análise · EMA148A Teoria de Grupos · EMA155 Desenho Geométrico
+
 ### Projetos em destaque
 - 🛒 **Developer** — projetos de desenvolvimento (loja em C + Docker)
 - 🧮 **EMA151 — Pensamento Computacional** — PUCPR
