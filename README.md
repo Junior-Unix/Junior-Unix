@@ -32,14 +32,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### Estatísticas
-<div align="center">
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Junior-Unix&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Junior-Unix&layout=compact&theme=tokyonight&hide_border=true)
-
-![Sequência de contribuições](https://streak-stats.demolab.com?user=Junior-Unix&theme=tokyonight&hide_border=true)
-
-</div>
+Cartão de estatísticas servido em C no Azure — em implantação.
 
 ### Minha literatura
 - 📚 **Cálculo** — Apostol (vol. I e II), Leithold (vol. 1 e 2), Stewart
