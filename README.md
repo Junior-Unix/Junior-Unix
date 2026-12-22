@@ -8,9 +8,9 @@
 
 <div align="center">
 
-![PUCPR](https://img.shields.io/badge/PUCPR-Licenciatura_em_Matem%C3%A1tica-8A1538?style=for-the-badge&logo=graduation-cap&logoColor=white)
-![PIBID](https://img.shields.io/badge/PIBID-CAPES-0078D4?style=for-the-badge&logoColor=white)
-![SEED-PR](https://img.shields.io/badge/SEED--PR-Professor_PSS-4CC2FF?style=for-the-badge&logoColor=white)
+[![PUCPR](https://img.shields.io/badge/PUCPR-Licenciatura_em_Matem%C3%A1tica-8A1538?style=for-the-badge&logo=graduation-cap&logoColor=white)](https://www.pucpr.br)
+[![PIBID](https://img.shields.io/badge/PIBID-CAPES-0078D4?style=for-the-badge&logoColor=white)](https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pibid)
+[![SEED-PR](https://img.shields.io/badge/SEED--PR-Professor_PSS-4CC2FF?style=for-the-badge&logoColor=white)](https://www.educacao.pr.gov.br)
 
 </div>
 
