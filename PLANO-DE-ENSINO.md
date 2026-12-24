@@ -268,3 +268,142 @@ Eu cursei esta disciplina no 2º período.
 - DEL-MASSO, Maria Candida Soares; COTTA, Maria Amélia de Castro; SANTOS, Marisa Aparecida Pereira. Ética em pesquisa científica: conceitos e finalidades.
 - LAKATOS, Eva Maria; MARCONI, Marina de Andrade. *Metodologia científica*. 2. ed. São Paulo: Atlas.
 - PUNCH, Keith F. *Introdução à pesquisa social: abordagens qualitativas e quantitativas*. Petrópolis: Vozes.
+
+
+## 2025/1 — 3º período
+
+### Análise Combinatória e Probabilidade — GRAD_574623
+Professor: Celso Garcia
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- HAZZAN, Samuel. *Fundamentos de matemática elementar: combinatória e probabilidade*. São Paulo: Atual, 2004. v. 5.
+- MORGADO, Augusto César et al. *Análise combinatória e probabilidade*. Rio de Janeiro: SBM, 2006.
+- SANTOS, José Plínio de Oliveira; MELLO, Margarida P.; MURARI, Idani T. C. *Introdução à análise combinatória*. Rio de Janeiro: Ciência Moderna, 2007.
+
+**Literatura complementar**
+- DOLCE, Osvaldo; POMPEO, José Nicolau. *Fundamentos de matemática elementar: geometria plana*. São Paulo: Atual, 2013. v. 9.
+- IEZZI, Gelson et al. *Fundamentos de matemática elementar: matemática comercial, matemática financeira, estatística descritiva*. São Paulo: Atual, 2013. v. 11.
+- LIMA, Elon Lages et al. *A matemática do ensino médio*. Rio de Janeiro: SBM, 2006. v. 2.
+- MEYER, Paul L. *Probabilidade: aplicações à estatística*. Rio de Janeiro: LTC, 1983.
+- SPIEGEL, Murray R. *Probabilidade e estatística*. São Paulo: Makron, 1978.
+
+### Geometria Euclidiana — EMA127A / GRAD_574618
+Professora: Claudete Marlene Cargnin
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- BARBOSA, João Lucas Marques. *Geometria euclidiana plana*. Rio de Janeiro: SBM, 2006.
+- DOLCE, Osvaldo; POMPEO, José Nicolau. *Fundamentos de matemática elementar: geometria plana*. São Paulo: Atual, 2013. v. 9.
+- DOLCE, Osvaldo; POMPEO, José Nicolau. *Fundamentos de matemática elementar: geometria espacial*. São Paulo: Atual, 2013. v. 10.
+
+**Literatura complementar**
+- CARVALHO, Paulo Cezar Pinto. *Introdução à geometria espacial*. Rio de Janeiro: SBM, 2005.
+- COXFORD, Arthur F.; SHULTE, Albert P. (org.). *As ideias da álgebra*. São Paulo: Atual, 1995.
+- LIMA, Elon Lages. *Medida e forma em geometria*. Rio de Janeiro: SBM, 1997.
+- MOISE, Edwin E.; DOWNS, Floyd L. *Geometria moderna*. São Paulo: Edgard Blücher, 1971.
+- WAGNER, Eduardo. *Construções geométricas*. Rio de Janeiro: SBM, 2007.
+
+### História e Cultura Africana, Afro-Brasileira e Indígena — GRAD_574652
+Professora: Mariana Corção
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- ALMEIDA, Silvio Luiz de. *Racismo estrutural*. São Paulo: Pólen, 2019.
+- KRENAK, Ailton. *Ideias para adiar o fim do mundo*. São Paulo: Companhia das Letras, 2019.
+- MUNANGA, Kabengele. *Negritude: usos e sentidos*. Belo Horizonte: Autêntica, 2009.
+
+**Literatura complementar**
+- CARNEIRO, Sueli. *Racismo, sexismo e desigualdade no Brasil*. São Paulo: Selo Negro, 2011.
+- FANON, Frantz. *Pele negra, máscaras brancas*. Salvador: Edufba, 2008.
+- GOMES, Nilma Lino. *O movimento negro educador*. Petrópolis: Vozes, 2017.
+- KOPENAWA, Davi; ALBERT, Bruce. *A queda do céu*. São Paulo: Companhia das Letras, 2015.
+- MBEMBE, Achille. *Crítica da razão negra*. São Paulo: N-1, 2018.
+
+### Liderança e Gestão de Problemas Sociais — GRAD_574655
+Professora: Andréa Marília de Souza Pinto
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- CHIAVENATO, Idalberto. *Gestão de pessoas*. Rio de Janeiro: Elsevier, 2010.
+- DRUCKER, Peter F. *O gestor eficaz*. Rio de Janeiro: LTC, 2010.
+- GOLEMAN, Daniel. *Inteligência emocional*. Rio de Janeiro: Objetiva, 2012.
+
+**Literatura complementar**
+- COVEY, Stephen R. *Os 7 hábitos das pessoas altamente eficazes*. São Paulo: BestSeller, 2017.
+- HUNTER, James C. *O monge e o executivo*. Rio de Janeiro: Sextante, 2004.
+- MAXWELL, John C. *As 21 irrefutáveis leis da liderança*. Rio de Janeiro: Thomas Nelson, 2007.
+- ROBBINS, Stephen P. *Comportamento organizacional*. São Paulo: Pearson, 2010.
+- SENGE, Peter M. *A quinta disciplina*. Rio de Janeiro: BestSeller, 2013.
+
+### Metodologia do Ensino de Matemática — GRAD_574617
+Professora: Claudete Marlene Cargnin
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- BICUDO, Maria Aparecida Viggiani (org.). *Pesquisa em educação matemática*. São Paulo: Editora UNESP, 1999.
+- D'AMBROSIO, Ubiratan. *Educação matemática: da teoria à prática*. Campinas: Papirus, 1996.
+- LORENZATO, Sergio. *Para aprender matemática*. Campinas: Autores Associados, 2010.
+
+**Literatura complementar**
+- FIORENTINI, Dario; LORENZATO, Sergio. *Investigação em educação matemática*. Campinas: Autores Associados, 2006.
+- MIGUEL, Antonio; MIORIM, Maria Ângela. *História na educação matemática*. Belo Horizonte: Autêntica, 2004.
+- PAIS, Luiz Carlos. *Didática da matemática: uma análise da influência francesa*. Belo Horizonte: Autêntica, 2001.
+- PONTE, João Pedro da; BROCARDO, Joana; OLIVEIRA, Hélia. *Investigações matemáticas na sala de aula*. Belo Horizonte: Autêntica, 2005.
+- SMOLE, Kátia Stocco; DINIZ, Maria Ignez. *Ler, escrever e resolver problemas*. Porto Alegre: ArtMed, 2001.
+
+### Pensamento Computacional — GRAD_574624
+Professor: Celso Garcia
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- BEECHER, Karl. *Computational thinking: a beginner's guide to problem-solving and programming*. Swindon: BCS, 2017.
+- MANZANO, José Augusto N. G.; OLIVEIRA, Jayr Figueiredo de. *Algoritmos: lógica para desenvolvimento de programação de computadores*. São Paulo: Érica, 2016.
+- WING, Jeannette M. Computational thinking. *Communications of the ACM*, v. 49, n. 3, 2006.
+
+**Literatura complementar**
+- BORATTI, Isaias Camilo. *Programação orientada a objetos em Java*. Florianópolis: Visual Books, 2007.
+- CORMEN, Thomas H. et al. *Algoritmos: teoria e prática*. Rio de Janeiro: Elsevier, 2012.
+- DEITEL, Paul; DEITEL, Harvey. *Java: como programar*. São Paulo: Pearson, 2010.
+- FARRER, Harry et al. *Algoritmos estruturados*. Rio de Janeiro: LTC, 1999.
+- FORBELLONE, André Luiz Villar; EBERSPÄCHER, Henri Frederico. *Lógica de programação*. São Paulo: Pearson, 2005.
+
+### Projeto STEAM — GRAD_574622
+Professor: Edival de Morais
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- BACICH, Lilian; MORAN, José. *Metodologias ativas para uma educação inovadora*. Porto Alegre: Penso, 2018.
+- BENDER, William N. *Aprendizagem baseada em projetos*. Porto Alegre: Penso, 2014.
+- RESNICK, Mitchel. *Jardim de infância para a vida toda*. Porto Alegre: Penso, 2020.
+
+**Literatura complementar**
+- BLINKSTEIN, Paulo. *Educação maker: quando todos fazem*. São Paulo: Penso, 2016.
+- FREIRE, Paulo. *Pedagogia da autonomia*. São Paulo: Paz e Terra, 1996.
+- MORAN, José Manuel. *Novas tecnologias e mediação pedagógica*. Campinas: Papirus, 2000.
+- PAPERT, Seymour. *A máquina das crianças*. Porto Alegre: ArtMed, 2008.
+- VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
+
+### Responsabilidade Socioambiental — GRAD_574653
+Professora: Denise Maria Mansani Wolf
+Semestre: 2025/1
+Eu cursei esta disciplina no 3º período.
+
+**Literatura básica**
+- BOFF, Leonardo. *Sustentabilidade: o que é — o que não é*. Petrópolis: Vozes, 2012.
+- SACHS, Ignacy. *Desenvolvimento includente, sustentável, sustentado*. Rio de Janeiro: Garamond, 2008.
+- VEIGA, José Eli da. *Desenvolvimento sustentável: o desafio do século XXI*. Rio de Janeiro: Garamond, 2008.
+
+**Literatura complementar**
+- CAPRA, Fritjof. *A teia da vida*. São Paulo: Cultrix, 1996.
+- DIAS, Genebaldo Freire. *Educação ambiental: princípios e práticas*. São Paulo: Gaia, 2004.
+- LEFF, Enrique. *Epistemologia ambiental*. São Paulo: Cortez, 2001.
+- MORIN, Edgar. *Os sete saberes necessários à educação do futuro*. São Paulo: Cortez, 2000.
+- SACHS, Ignacy. *Caminhos para o desenvolvimento sustentável*. Rio de Janeiro: Garamond, 2002.
