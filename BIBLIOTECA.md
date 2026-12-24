@@ -1,8 +1,8 @@
 # Biblioteca / Bibliothek
 
-Atualizado em 23/12/2026 a partir dos arquivos reais do OneDrive pessoal de Nelson, conferidos pela folha de rosto quando o nome do arquivo não bastava.
+Atualizado em 23/12/2026 a partir dos arquivos reais do meu OneDrive pessoal, conferidos pela folha de rosto quando o nome do arquivo não bastava.
 
-> Observação: são livros da biblioteca de Nelson, listados como registro de biblioteca/leitura. Não são arquivos para baixar. Os livros baixados por Muse são de fontes oficiais abertas/Open Access.
+> Observação: são livros da minha biblioteca, listados como registro de biblioteca/leitura. Não são arquivos para baixar. Os livros baixados são de fontes oficiais abertas/Open Access.
 
 ## Matemática
 
