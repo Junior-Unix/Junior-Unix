@@ -16,9 +16,8 @@
 
 ### Sobre mim
 - 🎓 Estudante de Licenciatura em Matemática na PUCPR (7º período)
-- 🏫 Professor de Matemática (PSS/SEED-PR) e bolsista PIBID
-- 📚 Também dou aula de Análise e Desenvolvimento de Sistemas e de Física pelo PSS/SEED-PR
-- 💻 Programador — sistemas em C, logística e comércio
+- 🏫 Professor de Matemática, Física e ADS (PSS/SEED-PR) e bolsista PIBID
+- 💻 Programador em C, C++, PHP e Python
 - 📐 Estudando Análise com Elon Lages Lima
 - 🎥 YouTube: **LostDog** · Instagram: [@nelson_matematica](https://instagram.com/nelson_matematica)
 
