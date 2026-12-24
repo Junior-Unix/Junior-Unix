@@ -546,3 +546,125 @@ Eu cursei esta disciplina no 4º período.
 - MORTARI, Cezar A. *Introdução à lógica*. São Paulo: Editora UNESP, 2001.
 - ROSEN, Kenneth H. *Matemática discreta e suas aplicações*. São Paulo: McGraw-Hill, 2009.
 - SCHEINERMAN, Edward R. *Matemática discreta: uma introdução*. São Paulo: Cengage, 2011.
+
+
+## 2026/1 — 5º período
+
+### Cálculo de Várias Variáveis — GRAD_695779
+Professor: Mozart Gonçalves
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- FLEMMING, Diva Marília; GONÇALVES, Mirian Buss. *Cálculo B: funções de várias variáveis, integrais múltiplas, integrais curvilíneas e de superfície*. São Paulo: Pearson, 2007.
+- STEWART, James. *Cálculo*. São Paulo: Cengage, 2009. v. 2.
+- THOMAS, George B. *Cálculo*. São Paulo: Pearson, 2003. v. 2.
+
+**Literatura complementar**
+- ANTON, Howard. *Cálculo*. Porto Alegre: Bookman, 2007. v. 2.
+- GUIDORIZZI, Hamilton Luiz. *Um curso de cálculo*. Rio de Janeiro: LTC, 2002. v. 2.
+- LEITHOLD, Louis. *O cálculo com geometria analítica*. São Paulo: Harbra, 1994. v. 2.
+- MUNEM, Mustafa A.; FOULIS, David J. *Cálculo*. Rio de Janeiro: LTC, 1982. v. 2.
+- SWOKOWSKI, Earl W. *Cálculo com geometria analítica*. São Paulo: Makron, 1994. v. 2.
+
+### Equações Diferenciais — GRAD_695781
+Professor: Eduardo Quadros da Silva
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- BOYCE, William E.; DIPRIMA, Richard C. *Equações diferenciais elementares e problemas de valores de contorno*. Rio de Janeiro: LTC, 2010.
+- BRONSON, Richard. *Equações diferenciais*. Porto Alegre: Bookman, 2008.
+- ZILL, Dennis G.; CULLEN, Michael R. *Equações diferenciais*. São Paulo: Pearson, 2001. v. 1.
+
+**Literatura complementar**
+- AYRES, Frank. *Equações diferenciais*. São Paulo: McGraw-Hill, 1978.
+- BASSANEZI, Rodney Carlos; FERREIRA JR., Wilson Castro. *Equações diferenciais com aplicações*. São Paulo: Harbra, 1988.
+- FIGUEIREDO, Djairo Guedes de; NEVES, Aloisio Freiria. *Equações diferenciais aplicadas*. Rio de Janeiro: IMPA, 2001.
+- KREYSZIG, Erwin. *Matemática superior para engenharia*. Rio de Janeiro: LTC, 2009. v. 1.
+- SIMMONS, George F. *Equações diferenciais: teoria, técnica e prática*. São Paulo: McGraw-Hill, 2008.
+
+### Estágio Curricular Supervisionado I — GRAD_695822
+Professora: Claudete Marlene Cargnin
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- PIMENTA, Selma Garrido; LIMA, Maria Socorro Lucena. *Estágio e docência*. São Paulo: Cortez, 2004.
+- TARDIF, Maurice. *Saberes docentes e formação profissional*. Petrópolis: Vozes, 2002.
+- VEIGA, Ilma Passos Alencastro (org.). *Repensando a didática*. Campinas: Papirus, 1996.
+
+**Literatura complementar**
+- FIORENTINI, Dario; LORENZATO, Sergio. *Investigação em educação matemática*. Campinas: Autores Associados, 2006.
+- LIBÂNEO, José Carlos. *Didática*. São Paulo: Cortez, 2013.
+- LORENZATO, Sergio. *Para aprender matemática*. Campinas: Autores Associados, 2010.
+- PERRENOUD, Philippe. *Dez novas competências para ensinar*. Porto Alegre: ArtMed, 2000.
+- ZABALA, Antoni. *A prática educativa: como ensinar*. Porto Alegre: ArtMed, 1998.
+
+### Física Básica II — GRAD_695428
+Professor: Edival de Morais
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. *Fundamentos de física*. Rio de Janeiro: LTC, 2009. v. 2.
+- HEWITT, Paul G. *Fundamentos de física conceitual*. Porto Alegre: Bookman, 2009.
+- TIPLER, Paul A.; MOSCA, Gene. *Física para cientistas e engenheiros*. Rio de Janeiro: LTC, 2009. v. 1.
+
+**Literatura complementar**
+- GASPAR, Alberto. *Compreendendo a física*. São Paulo: Ática, 2013. v. 2.
+- NUSSENZVEIG, Herch Moysés. *Curso de física básica*. São Paulo: Edgard Blücher, 2002. v. 2.
+- PIETROCOLA, Maurício et al. *Física em contextos*. Curitiba: FTD, 2011. v. 2.
+- RAMALHO JR., Francisco et al. *Os fundamentos da física*. São Paulo: Moderna, 2015. v. 2.
+- SERWAY, Raymond A.; JEWETT, John W. *Princípios de física*. São Paulo: Cengage, 2014. v. 2.
+
+### Fundamentos de Aritmética — GRAD_701179
+Professor: Mozart Gonçalves
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- DOMINGUES, Hygino H.; IEZZI, Gelson. *Álgebra moderna*. São Paulo: Atual, 2003.
+- HEFEZ, Abramo. *Curso de álgebra*. Rio de Janeiro: IMPA, 2010. v. 1.
+- MILIES, César Polcino; COELHO, Sônia Pitta. *Números: uma introdução à matemática*. São Paulo: Edusp, 2001.
+
+**Literatura complementar**
+- ALENCAR FILHO, Edgard de. *Teoria elementar dos números*. São Paulo: Nobel, 1985.
+- COUTINHO, Severino Collier. *Números inteiros e criptografia RSA*. Rio de Janeiro: IMPA, 2009.
+- HEFEZ, Abramo. *Elementos de aritmética*. Rio de Janeiro: SBM, 2011.
+- LIMA, Elon Lages et al. *A matemática do ensino médio*. Rio de Janeiro: SBM, 2006. v. 1.
+- SANTOS, José Plínio de Oliveira. *Introdução à teoria dos números*. Rio de Janeiro: IMPA, 2009.
+
+### Laboratório de Prática Docente: Material Didático, Instrumentalização e Recursos Educacional — GRAD_695343
+Professora: Maria Angélica Pinto Nunes Pizani
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- BACICH, Lilian; MORAN, José. *Metodologias ativas para uma educação inovadora*. Porto Alegre: Penso, 2018.
+- KENSKI, Vani Moreira. *Educação e tecnologias: o novo ritmo da informação*. Campinas: Papirus, 2007.
+- MORAN, José Manuel. *Novas tecnologias e mediação pedagógica*. Campinas: Papirus, 2000.
+
+**Literatura complementar**
+- ALMEIDA, Fernando José de. *Educação e informática: os computadores na escola*. São Paulo: Cortez, 2012.
+- GABRIEL, Martha. *Educar: a (r)evolução digital na educação*. São Paulo: Saraiva, 2013.
+- KENSKI, Vani Moreira. *Tecnologias e ensino presencial e a distância*. Campinas: Papirus, 2003.
+- LÉVY, Pierre. *Cibercultura*. São Paulo: Editora 34, 1999.
+- VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
+
+### Políticas Educacionais e Gestão Escolar — GRAD_695341
+Professor: Tiago Costa Sanches
+Semestre: 2026/1
+Eu cursei esta disciplina no 5º período.
+
+**Literatura básica**
+- LIBÂNEO, José Carlos; OLIVEIRA, João Ferreira de; TOSCHI, Mirza Seabra. *Educação escolar: políticas, estrutura e organização*. São Paulo: Cortez, 2003.
+- SAVIANI, Dermeval. *A nova lei da educação*. Campinas: Autores Associados, 2011.
+- VEIGA, Ilma Passos Alencastro (org.). *Projeto político-pedagógico da escola*. Campinas: Papirus, 1995.
+
+**Literatura complementar**
+- BRASIL. *Lei nº 9.394, de 20 de dezembro de 1996: Lei de Diretrizes e Bases da Educação Nacional*.
+- CURY, Carlos Roberto Jamil. *Legislação educacional brasileira*. Rio de Janeiro: DP&A, 2000.
+- LÜCK, Heloísa. *Gestão educacional: uma questão paradigmática*. Petrópolis: Vozes, 2006.
+- PARO, Vitor Henrique. *Gestão democrática da escola pública*. São Paulo: Ática, 2001.
+- SAVIANI, Dermeval. *Educação brasileira: estrutura e sistema*. Campinas: Autores Associados, 2008.
