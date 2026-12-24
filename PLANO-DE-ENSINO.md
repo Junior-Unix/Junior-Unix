@@ -109,3 +109,162 @@ Eu cursei esta disciplina com o Prof. Dr. Edival de Morais.
 - PÉREZ, Daniel G.; TORREGROSA, Joaquín M. La resolución de problemas de física: una didáctica alternativa.
 - PIETROCOLA, Maurício et al. *Física em contextos*. 3. ed. Curitiba: FTD, 2011. v. 2.
 - RAMALHO JR., Francisco et al. *Os fundamentos da física*. 11. ed. São Paulo: Moderna, 2015. v. 2 e 3.
+
+
+## 2024/2 — 2º período
+
+### Cálculo Diferencial de Uma Variável — código Canvas 40705
+Professor: Eduardo Quadros da Silva
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- STEWART, James. *Cálculo*. São Paulo: Cengage, 2009. v. 1.
+- FLEMMING, Diva Marília; GONÇALVES, Mirian Buss. *Cálculo A*. São Paulo: Pearson, 2006.
+- THOMAS, George B. *Cálculo*. São Paulo: Pearson, 2002. v. 1.
+- Revista Diálogo Educacional. Curitiba: Champagnat, 2010.
+
+**Literatura complementar**
+- HOFFMANN, Laurence D.; BRADLEY, Gerald L. *Cálculo: um curso moderno e suas aplicações*. Rio de Janeiro: LTC, 2010.
+- ANTON, Howard. *Cálculo*. Porto Alegre: Bookman, 2007. v. 1.
+- SWOKOWSKI, Earl W. *Cálculo com geometria analítica*. São Paulo: Makron, 1994. v. 1.
+- GUIDORIZZI, Hamilton Luiz. *Um curso de cálculo*. Rio de Janeiro: LTC, 2001. v. 1.
+- AYRES, Frank; MENDELSON, Elliott. *Cálculo diferencial e integral*. São Paulo: Makron, 1994.
+- Práxis Educacional. Vitória da Conquista: UESB, 2005.
+
+### Estatística Descritiva e Inferencial — código Canvas 40710
+Professor: Celso Garcia
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- MAGALHÃES, Marcos Nascimento; LIMA, Antonio Carlos Pedroso de. *Noções de probabilidade e estatística*. São Paulo: Edusp, 2005.
+- DEVORE, Jay L. *Probabilidade e estatística para engenharia e ciências*. São Paulo: Cengage, 2006.
+- TRIOLA, Mario F. *Introdução à estatística*. Rio de Janeiro: LTC, 2008.
+
+**Literatura complementar**
+- BUSSAB, Wilton de Oliveira; MORETTIN, Pedro Alberto. *Estatística básica*. São Paulo: Saraiva, 2010.
+- MONTGOMERY, Douglas C.; RUNGER, George C. *Estatística aplicada e probabilidade para engenheiros*. Rio de Janeiro: LTC, 2003.
+- SPIEGEL, Murray R. *Probabilidade e estatística*. São Paulo: Makron, 1978.
+- WITTE, Robert S.; WITTE, John S. *Estatística*. Rio de Janeiro: LTC, 2005.
+- MOORE, David S. *A estatística básica e sua prática*. Rio de Janeiro: LTC, 2000.
+
+### Ética — código Canvas 40735
+Professor: Leo Peruzzo Júnior
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- ARISTÓTELES. *Ética a Nicômaco*. São Paulo: Abril Cultural, 1973.
+- Aurora: revista de filosofia. Curitiba: Champagnat.
+- SPRICIGO, Luiz et al. *Mosaico das cinco cores*. Curitiba: Champagnat.
+
+**Literatura complementar**
+- AGUIAR, Odilio Alves. *Filosofia, política e ética em Hannah Arendt*. Ijuí: Unijuí.
+- CANDIOTTO, Cesar. *Filosofia e ética: diálogos contemporâneos*. Curitiba: Champagnat, 2023.
+- JONAS, Hans. *O princípio responsabilidade*. Rio de Janeiro: Contraponto.
+- KANT, Immanuel. *Fundamentação da metafísica dos costumes*. São Paulo: Companhia Editora Nacional.
+- MARCONDES, Danilo. *Textos básicos de ética*. Rio de Janeiro: Zahar.
+- SGANZERLA, Anor et al. *Ética em movimento*. São Paulo: Paulus.
+
+### Geometria Analítica — código Canvas 40701
+Professora: Ana Paula Jahn
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- STEINBRUCH, Alfredo; WINTERLE, Paulo. *Geometria analítica*. São Paulo: McGraw-Hill, 1987.
+- VENTURI, Jacir J. *Álgebra vetorial e geometria analítica*. Curitiba, 1994.
+- WINTERLE, Paulo. *Vetores e geometria analítica*. São Paulo: Makron, 2000.
+
+**Literatura complementar**
+- ANTON, Howard; RORRES, Chris. *Álgebra linear com aplicações*. Porto Alegre: Bookman, 2001.
+- BOULOS, Paulo; CAMARGO, Ivan de. *Geometria analítica: um tratamento vetorial*. São Paulo: McGraw-Hill, 1987.
+- BOULOS, Paulo; CAMARGO, Ivan de. *Introdução à geometria analítica no espaço*. São Paulo: Makron, 1997.
+- LEHMANN, Charles H. *Geometria analítica*. São Paulo: Globo.
+- RIGHETTO, Armando. *Vetores e geometria analítica*. São Paulo: IBLC, 1982.
+
+### Introdução à Física Experimental — código Canvas 40459
+Professor: Carlos Alberto Vasconcelos Bezerra
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- CAMPOS, Agostinho Aurélio Garcia et al. *Física experimental básica na universidade*. Belo Horizonte: UFMG.
+- HELENE, Otaviano A. M.; VANIN, Vito R. *Tratamento estatístico de dados em física experimental*. São Paulo: Edgard Blücher.
+- JURAITIS, Klemensas Rimgaudas; DOMICIANO, João Baptista. *Introdução ao laboratório de física*. Londrina: UEL.
+
+**Literatura complementar**
+- PIACENTINI, João J. et al. *Introdução ao laboratório de física*. Florianópolis: UFSC.
+- JURAITIS, Klemensas Rimgaudas. *Guia de laboratório de física geral 1*. Londrina: UEL.
+- VUOLO, José Henrique. *Fundamentos da teoria de erros*. São Paulo: Edgard Blücher, 1996.
+- HEWITT, Paul G. *Fundamentos de física conceitual*. Porto Alegre: Bookman, 2009.
+- BRITO CRUZ, Carlos H. de et al. *Guia para física experimental: caderno de laboratório, gráficos e erros*.
+
+### Laboratório de Práticas Docentes: Competências e Habilidades BNCC — GRAD_489786
+Professora: Márcia Maria Fernandes de Oliveira
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- BRASIL. Ministério da Educação. *Base Nacional Comum Curricular*. Brasília: MEC, 2018.
+- PERRENOUD, Philippe. *Dez novas competências para ensinar*. Porto Alegre: ArtMed, 2000.
+- ZABALA, Antoni; ARNAU, Laia. *Como aprender e ensinar competências*. Porto Alegre: ArtMed, 2010.
+
+**Literatura complementar**
+- ANTUNES, Celso. *Como desenvolver as competências em sala de aula*. Petrópolis: Vozes, 2001.
+- BRASIL. Ministério da Educação. *Parâmetros Curriculares Nacionais*. Brasília: MEC, 1998.
+- DELORS, Jacques et al. *Educação: um tesouro a descobrir*. São Paulo: Cortez, 1998.
+- MACHADO, Nilson José. *Educação: projetos e valores*. São Paulo: Escrituras, 2000.
+- PERRENOUD, Philippe. *Construir as competências desde a escola*. Porto Alegre: ArtMed, 1999.
+
+### Laboratório de Práticas Docentes: Metodologias para a Aprendizagem Ativa — GRAD_489787
+Professora: Claudete Marlene Cargnin
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- BACICH, Lilian; MORAN, José. *Metodologias ativas para uma educação inovadora*. Porto Alegre: Penso, 2018.
+- BERGMANN, Jonathan; SAMS, Aaron. *Sala de aula invertida: uma metodologia ativa de aprendizagem*. Rio de Janeiro: LTC, 2016.
+- FREIRE, Paulo. *Pedagogia da autonomia*. São Paulo: Paz e Terra, 1996.
+
+**Literatura complementar**
+- ANASTASIOU, Léa das Graças Camargos; ALVES, Leonir Pessate. *Processos de ensinagem na universidade*. Joinville: Univille, 2003.
+- BENDER, William N. *Aprendizagem baseada em projetos*. Porto Alegre: Penso, 2014.
+- DIESEL, Aline; BALDEZ, Alda Leila Santos; MARTINS, Silvana Neumann. Os princípios das metodologias ativas de ensino. *Thêma*, 2017.
+- MORAN, José Manuel. *Novas tecnologias e mediação pedagógica*. Campinas: Papirus, 2000.
+- VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
+
+### Leitura e Escrita Acadêmica — GRAD_527134
+Professor: equipe docente da disciplina (EaD)
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- KOCH, Ingedore Villaça; ELIAS, Vanda Maria. *Ler e compreender: os sentidos do texto*. São Paulo: Contexto, 2006.
+- MARCUSCHI, Luiz Antônio. *Produção textual, análise de gêneros e compreensão*. São Paulo: Parábola, 2008.
+- MOTTA-ROTH, Désirée; HENDGES, Graciela Rabuske. *Produção textual na universidade*. São Paulo: Parábola, 2010.
+
+**Literatura complementar**
+- KOCH, Ingedore Villaça; ELIAS, Vanda Maria. *Escrever e argumentar*. São Paulo: Contexto, 2016.
+- SEVERINO, Antônio Joaquim. *Metodologia do trabalho científico*. São Paulo: Cortez, 2017.
+- GIL, Antonio Carlos. *Como elaborar projetos de pesquisa*. São Paulo: Atlas, 2002.
+- LAKATOS, Eva Maria; MARCONI, Marina de Andrade. *Fundamentos de metodologia científica*. São Paulo: Atlas, 2003.
+- MEDEIROS, João Bosco. *Redação científica*. São Paulo: Atlas, 2009.
+
+### Pesquisa em Perspectiva — GRAD_489785
+Professora: Inez Gaias
+Semestre: 2024/2
+Eu cursei esta disciplina no 2º período.
+
+**Literatura básica**
+- CHIZZOTTI, Antonio. *Pesquisa em ciências humanas e sociais*. São Paulo: Cortez, 1995.
+- GIL, Antonio Carlos. *Métodos e técnicas de pesquisa social*. 4. ed. São Paulo: Atlas, 1994.
+- MINAYO, Maria Cecília de Souza; DESLANDES, Suely Ferreira; GOMES, Romeu. *Pesquisa social: teoria, método e criatividade*. Petrópolis: Vozes.
+
+**Literatura complementar**
+- BRASIL. Ministério da Saúde; Conselho Nacional de Saúde. Resolução nº 466, de 12 de dezembro de 2012.
+- CASARIN, Helen de Castro Silva; CASARIN, Samuel José. *Pesquisa científica: da teoria à prática*. Curitiba: Intersaberes.
+- DEL-MASSO, Maria Candida Soares; COTTA, Maria Amélia de Castro; SANTOS, Marisa Aparecida Pereira. Ética em pesquisa científica: conceitos e finalidades.
+- LAKATOS, Eva Maria; MARCONI, Marina de Andrade. *Metodologia científica*. 2. ed. São Paulo: Atlas.
+- PUNCH, Keith F. *Introdução à pesquisa social: abordagens qualitativas e quantitativas*. Petrópolis: Vozes.
