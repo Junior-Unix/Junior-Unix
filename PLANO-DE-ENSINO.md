@@ -668,3 +668,108 @@ Eu cursei esta disciplina no 5º período.
 - LÜCK, Heloísa. *Gestão educacional: uma questão paradigmática*. Petrópolis: Vozes, 2006.
 - PARO, Vitor Henrique. *Gestão democrática da escola pública*. São Paulo: Ática, 2001.
 - SAVIANI, Dermeval. *Educação brasileira: estrutura e sistema*. Campinas: Autores Associados, 2008.
+
+
+## 2026/2 — 6º período
+
+### Cálculo Vetorial — GRAD_735483
+Professor: Celso Garcia
+Semestre: 2026/2
+Eu cursei esta disciplina no 6º período.
+
+**Literatura básica**
+- FLEMMING, Diva Marília; GONÇALVES, Mirian Buss. *Cálculo B: funções de várias variáveis, integrais múltiplas, integrais curvilíneas e de superfície*. São Paulo: Pearson, 2007.
+- STEWART, James. *Cálculo*. São Paulo: Cengage, 2009. v. 2.
+- THOMAS, George B. *Cálculo*. São Paulo: Pearson, 2003. v. 2.
+
+**Literatura complementar**
+- ANTON, Howard. *Cálculo*. Porto Alegre: Bookman, 2007. v. 2.
+- GUIDORIZZI, Hamilton Luiz. *Um curso de cálculo*. Rio de Janeiro: LTC, 2002. v. 2.
+- LEITHOLD, Louis. *O cálculo com geometria analítica*. São Paulo: Harbra, 1994. v. 2.
+- MUNEM, Mustafa A.; FOULIS, David J. *Cálculo*. Rio de Janeiro: LTC, 1982. v. 2.
+- SWOKOWSKI, Earl W. *Cálculo com geometria analítica*. São Paulo: Makron, 1994. v. 2.
+
+### Direitos Humanos — GRAD_737547
+Professor: Leo Peruzzo Júnior
+Semestre: 2026/2
+Eu cursei esta disciplina no 6º período.
+
+**Literatura básica**
+- BOBBIO, Norberto. *A era dos direitos*. Rio de Janeiro: Elsevier, 2004.
+- COMPARATO, Fábio Konder. *A afirmação histórica dos direitos humanos*. São Paulo: Saraiva, 2015.
+- PIOVESAN, Flávia. *Direitos humanos e o direito constitucional internacional*. São Paulo: Saraiva, 2013.
+
+**Literatura complementar**
+- ARENDT, Hannah. *Origens do totalitarismo*. São Paulo: Companhia das Letras, 2012.
+- CANDAU, Vera Maria (org.). *Educação em direitos humanos e formação de professores*. São Paulo: Cortez, 2013.
+- DALLARI, Dalmo de Abreu. *Direitos humanos e cidadania*. São Paulo: Moderna, 2004.
+- HUNT, Lynn. *A invenção dos direitos humanos*. São Paulo: Companhia das Letras, 2009.
+- SANTOS, Boaventura de Sousa. *Se Deus fosse um ativista dos direitos humanos*. São Paulo: Cortez, 2013.
+
+### Estágio Curricular Supervisionado II — GRAD_737548
+Professora: Claudete Marlene Cargnin
+Semestre: 2026/2
+Eu cursei esta disciplina no 6º período.
+
+**Literatura básica**
+- PIMENTA, Selma Garrido; LIMA, Maria Socorro Lucena. *Estágio e docência*. São Paulo: Cortez, 2004.
+- TARDIF, Maurice. *Saberes docentes e formação profissional*. Petrópolis: Vozes, 2002.
+- VEIGA, Ilma Passos Alencastro (org.). *Repensando a didática*. Campinas: Papirus, 1996.
+
+**Literatura complementar**
+- FIORENTINI, Dario; LORENZATO, Sergio. *Investigação em educação matemática*. Campinas: Autores Associados, 2006.
+- LIBÂNEO, José Carlos. *Didática*. São Paulo: Cortez, 2013.
+- LORENZATO, Sergio. *Para aprender matemática*. Campinas: Autores Associados, 2010.
+- PERRENOUD, Philippe. *Dez novas competências para ensinar*. Porto Alegre: ArtMed, 2000.
+- ZABALA, Antoni. *A prática educativa: como ensinar*. Porto Alegre: ArtMed, 1998.
+
+### Física Básica III — GRAD_735481
+Professor: Edival de Morais
+Semestre: 2026/2
+Eu cursei esta disciplina no 6º período.
+
+**Literatura básica**
+- HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. *Fundamentos de física*. Rio de Janeiro: LTC, 2009. v. 3.
+- HEWITT, Paul G. *Fundamentos de física conceitual*. Porto Alegre: Bookman, 2009.
+- TIPLER, Paul A.; MOSCA, Gene. *Física para cientistas e engenheiros*. Rio de Janeiro: LTC, 2009. v. 2.
+
+**Literatura complementar**
+- GASPAR, Alberto. *Compreendendo a física*. São Paulo: Ática, 2013. v. 3.
+- NUSSENZVEIG, Herch Moysés. *Curso de física básica*. São Paulo: Edgard Blücher, 2002. v. 3.
+- PIETROCOLA, Maurício et al. *Física em contextos*. Curitiba: FTD, 2011. v. 3.
+- RAMALHO JR., Francisco et al. *Os fundamentos da física*. São Paulo: Moderna, 2015. v. 3.
+- SERWAY, Raymond A.; JEWETT, John W. *Princípios de física*. São Paulo: Cengage, 2014. v. 3.
+
+### Laboratório de Prática Docente: Abordagens e Metodologias Contemporâneas do Ensino — GRAD_737549
+Professora: Maria Angélica Pinto Nunes Pizani
+Semestre: 2026/2
+Eu cursei esta disciplina no 6º período.
+
+**Literatura básica**
+- BACICH, Lilian; MORAN, José. *Metodologias ativas para uma educação inovadora*. Porto Alegre: Penso, 2018.
+- KENSKI, Vani Moreira. *Educação e tecnologias: o novo ritmo da informação*. Campinas: Papirus, 2007.
+- MORAN, José Manuel. *Novas tecnologias e mediação pedagógica*. Campinas: Papirus, 2000.
+
+**Literatura complementar**
+- ALMEIDA, Fernando José de. *Educação e informática: os computadores na escola*. São Paulo: Cortez, 2012.
+- GABRIEL, Martha. *Educar: a (r)evolução digital na educação*. São Paulo: Saraiva, 2013.
+- KENSKI, Vani Moreira. *Tecnologias e ensino presencial e a distância*. Campinas: Papirus, 2003.
+- LÉVY, Pierre. *Cibercultura*. São Paulo: Editora 34, 1999.
+- VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
+
+### Relações e Funções — GRAD_736997
+Professor: Mozart Gonçalves
+Semestre: 2026/2
+Eu cursei esta disciplina no 6º período.
+
+**Literatura básica**
+- IEZZI, Gelson; MURAKAMI, Carlos. *Fundamentos de matemática elementar: conjuntos e funções*. São Paulo: Atual, 2013. v. 1.
+- LIMA, Elon Lages et al. *A matemática do ensino médio*. Rio de Janeiro: SBM, 2006. v. 1.
+- PAIVA, Manoel. *Matemática*. São Paulo: Moderna, 2009. v. 1.
+
+**Literatura complementar**
+- DANTE, Luiz Roberto. *Matemática: contexto e aplicações*. São Paulo: Ática, 2011. v. 1.
+- GIOVANNI, José Ruy; BONJORNO, José Roberto; GIOVANNI JR., José Ruy. *Matemática fundamental: uma nova abordagem*. São Paulo: FTD, 2011.
+- IEZZI, Gelson et al. *Matemática: ciência e aplicações*. São Paulo: Saraiva, 2010. v. 1.
+- SMOLE, Kátia Stocco; DINIZ, Maria Ignez. *Matemática: ensino médio*. São Paulo: Saraiva, 2010. v. 1.
+- SOUZA, Joamir. *Novo olhar matemática*. São Paulo: FTD, 2010. v. 1.
