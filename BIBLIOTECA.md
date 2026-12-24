@@ -78,3 +78,8 @@ Atualizado em 23/12/2026 a partir dos arquivos reais do meu OneDrive pessoal, co
 ## Língua estrangeira e gramática
 
 - *Grammatik kurz & bündig — Deutsch als Fremdsprache* — Heike Voit; revisão de Joachim Neubold e Leoni Röhr — PONS
+
+## Kindle
+
+Eu também mantenho minha biblioteca Kindle registrada em [KINDLE.md](KINDLE.md), com os livros que tenho na minha conta.
+
