@@ -407,3 +407,142 @@ Eu cursei esta disciplina no 3º período.
 - LEFF, Enrique. *Epistemologia ambiental*. São Paulo: Cortez, 2001.
 - MORIN, Edgar. *Os sete saberes necessários à educação do futuro*. São Paulo: Cortez, 2000.
 - SACHS, Ignacy. *Caminhos para o desenvolvimento sustentável*. Rio de Janeiro: Garamond, 2002.
+
+
+## 2025/2 — 4º período
+
+### Álgebra Linear — GRAD_644180
+Professor: Mozart Gonçalves
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- STEINBRUCH, Alfredo; WINTERLE, Paulo. *Álgebra linear*. São Paulo: Makron, 1987.
+- KOLMAN, Bernard; HILL, David R. *Introdução à álgebra linear com aplicações*. Rio de Janeiro: LTC, 2006.
+- POOLE, David. *Álgebra linear*. São Paulo: Cengage, 2016.
+
+**Literatura complementar**
+- ANTON, Howard; RORRES, Chris. *Álgebra linear com aplicações*. Porto Alegre: Bookman, 2012.
+- FRANCO, Neide Maria Bertoldi. *Álgebra linear*. São Paulo: Pearson, 2016.
+- HOLT, Jeffrey. *Álgebra linear com aplicações*. Rio de Janeiro: LTC, 2016.
+- LAY, David C. et al. *Álgebra linear e suas aplicações*. Rio de Janeiro: LTC, 2018.
+- BOLDRINI, José Luiz et al. *Álgebra linear*. São Paulo: Harbra, 1986.
+
+### Cálculo Integral de Uma Variável — GRAD_644184
+Professor: Eduardo Quadros da Silva
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- STEWART, James. *Cálculo*. São Paulo: Cengage, 2009. v. 1.
+- FLEMMING, Diva Marília; GONÇALVES, Mirian Buss. *Cálculo A*. São Paulo: Pearson, 2006.
+- THOMAS, George B. *Cálculo*. São Paulo: Pearson, 2002. v. 1.
+
+**Literatura complementar**
+- ANTON, Howard. *Cálculo*. Porto Alegre: Bookman, 2007. v. 1.
+- AYRES, Frank; MENDELSON, Elliott. *Cálculo diferencial e integral*. São Paulo: Makron, 1994.
+- GUIDORIZZI, Hamilton Luiz. *Um curso de cálculo*. Rio de Janeiro: LTC, 2001. v. 1.
+- HOFFMANN, Laurence D.; BRADLEY, Gerald L. *Cálculo: um curso moderno e suas aplicações*. Rio de Janeiro: LTC, 2010.
+- SWOKOWSKI, Earl W. *Cálculo com geometria analítica*. São Paulo: Makron, 1994. v. 1.
+
+### Didática — GRAD_639643
+Professora: Maria Angélica Pinto Nunes Pizani
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- LIBÂNEO, José Carlos. *Didática*. São Paulo: Cortez, 2013.
+- PIMENTA, Selma Garrido; ANASTASIOU, Léa das Graças Camargos. *Docência no ensino superior*. São Paulo: Cortez, 2002.
+- VEIGA, Ilma Passos Alencastro (org.). *Repensando a didática*. Campinas: Papirus, 1996.
+
+**Literatura complementar**
+- CANDAU, Vera Maria (org.). *A didática em questão*. Petrópolis: Vozes, 1984.
+- FREIRE, Paulo. *Pedagogia da autonomia*. São Paulo: Paz e Terra, 1996.
+- LUCKESI, Cipriano Carlos. *Avaliação da aprendizagem escolar*. São Paulo: Cortez, 2011.
+- PERRENOUD, Philippe. *Dez novas competências para ensinar*. Porto Alegre: ArtMed, 2000.
+- ZABALA, Antoni. *A prática educativa: como ensinar*. Porto Alegre: ArtMed, 1998.
+
+### Fundamentos Filosóficos, Históricos e Sociológicos da Educação — GRAD_639647
+Professor: Tiago Costa Sanches
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- ARANHA, Maria Lúcia de Arruda. *História da educação e da pedagogia*. São Paulo: Moderna, 2006.
+- GADOTTI, Moacir. *História das ideias pedagógicas*. São Paulo: Ática, 1993.
+- SAVIANI, Dermeval. *História das ideias pedagógicas no Brasil*. Campinas: Autores Associados, 2007.
+
+**Literatura complementar**
+- BOURDIEU, Pierre; PASSERON, Jean-Claude. *A reprodução*. Petrópolis: Vozes, 2008.
+- DEWEY, John. *Democracia e educação*. São Paulo: Ática, 2007.
+- DURKHEIM, Émile. *Educação e sociologia*. Petrópolis: Vozes, 2011.
+- FREIRE, Paulo. *Pedagogia do oprimido*. Rio de Janeiro: Paz e Terra, 2011.
+- MANACORDA, Mario Alighiero. *História da educação*. São Paulo: Cortez, 1995.
+
+### Física Básica I — GRAD_642695
+Professor: Edival de Morais
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. *Fundamentos de física*. Rio de Janeiro: LTC, 2008. v. 1.
+- HEWITT, Paul G. *Fundamentos de física conceitual*. Porto Alegre: Bookman, 2009.
+- TIPLER, Paul A.; MOSCA, Gene. *Física para cientistas e engenheiros*. Rio de Janeiro: LTC, 2009. v. 1.
+
+**Literatura complementar**
+- GASPAR, Alberto. *Compreendendo a física*. São Paulo: Ática, 2013. v. 1.
+- NUSSENZVEIG, Herch Moysés. *Curso de física básica*. São Paulo: Edgard Blücher, 2002. v. 1.
+- PIETROCOLA, Maurício et al. *Física em contextos*. Curitiba: FTD, 2011. v. 1.
+- RAMALHO JR., Francisco et al. *Os fundamentos da física*. São Paulo: Moderna, 2015. v. 1.
+- SERWAY, Raymond A.; JEWETT, John W. *Princípios de física*. São Paulo: Cengage, 2014. v. 1.
+
+### Laboratório de Prática Docente: Pesquisa Educacional — GRAD_639648
+Professor: Everson Manjinski
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- ANDRÉ, Marli Eliza Dalmazo Afonso de. *Etnografia da prática escolar*. Campinas: Papirus, 1995.
+- LÜDKE, Menga; ANDRÉ, Marli E. D. A. *Pesquisa em educação: abordagens qualitativas*. São Paulo: EPU, 1986.
+- MINAYO, Maria Cecília de Souza; DESLANDES, Suely Ferreira; GOMES, Romeu. *Pesquisa social: teoria, método e criatividade*. Petrópolis: Vozes, 2016.
+
+**Literatura complementar**
+- BOGDAN, Robert C.; BIKLEN, Sari Knopp. *Investigação qualitativa em educação*. Porto: Porto Editora, 1994.
+- CHIZZOTTI, Antonio. *Pesquisa em ciências humanas e sociais*. São Paulo: Cortez, 1995.
+- GIL, Antonio Carlos. *Métodos e técnicas de pesquisa social*. São Paulo: Atlas, 2008.
+- SEVERINO, Antônio Joaquim. *Metodologia do trabalho científico*. São Paulo: Cortez, 2017.
+- THIOLLENT, Michel. *Metodologia da pesquisa-ação*. São Paulo: Cortez, 2011.
+
+### Teologia e Sociedade — GRAD_644701
+Professor: Marcelo Luiz Pelizzoli
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- BOFF, Leonardo. *Teologia do cativeiro e da libertação*. Petrópolis: Vozes, 1980.
+- GUTIÉRREZ, Gustavo. *Teologia da libertação*. Petrópolis: Vozes, 2000.
+- LIBANIO, João Batista. *Teologia da revelação a partir da modernidade*. São Paulo: Loyola, 1992.
+
+**Literatura complementar**
+- ALVES, Rubem. *O que é religião*. São Paulo: Brasiliense, 1981.
+- BERGER, Peter L. *O dossel sagrado*. São Paulo: Paulus, 1985.
+- BETTO, Frei. *Fome de pão e de beleza*. São Paulo: Siciliano, 1990.
+- COMBLIN, José. *O povo de Deus*. São Paulo: Paulus, 2002.
+- TILLICH, Paul. *Dinâmica da fé*. São Leopoldo: Sinodal, 1985.
+
+### Teoria de Conjuntos e Lógica Elementar — GRAD_644185
+Professor: Cristian Schmidt
+Semestre: 2025/2
+Eu cursei esta disciplina no 4º período.
+
+**Literatura básica**
+- ALENCAR FILHO, Edgard de. *Teoria elementar dos conjuntos*. São Paulo: Nobel, 1968.
+- HALMOS, Paul R. *Teoria ingênua dos conjuntos*. São Paulo: Ciência Moderna, 2001.
+- LIPSCHUTZ, Seymour. *Teoria dos conjuntos*. São Paulo: McGraw-Hill, 1967.
+
+**Literatura complementar**
+- COPI, Irving M. *Introdução à lógica*. São Paulo: Mestre Jou, 1978.
+- DAGHLIAN, Jacob. *Lógica e álgebra de Boole*. São Paulo: Atlas, 1995.
+- MORTARI, Cezar A. *Introdução à lógica*. São Paulo: Editora UNESP, 2001.
+- ROSEN, Kenneth H. *Matemática discreta e suas aplicações*. São Paulo: McGraw-Hill, 2009.
+- SCHEINERMAN, Edward R. *Matemática discreta: uma introdução*. São Paulo: Cengage, 2011.
