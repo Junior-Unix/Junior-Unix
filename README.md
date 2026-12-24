@@ -58,7 +58,9 @@ Eu registro a minha trajetória disciplina por disciplina, com professor, semest
 ### 2024/1 — 1º período
 
 #### Aprendizagem e Cognição — código Canvas 32254
-Eu cursei esta disciplina com a Profa. Dra. Thalita Folmann da Silva.
+Professora: Thalita Folmann da Silva
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - COSENZA, Ramon Moreira; GUERRA, Leonor Bezerra. *Neurociência e educação*. Porto Alegre: ArtMed, 2011.
@@ -74,7 +76,9 @@ Eu cursei esta disciplina com a Profa. Dra. Thalita Folmann da Silva.
 - PILETTI, Nelson; ROSSATO, Solange Marques. *Psicologia da aprendizagem: da teoria do condicionamento ao construtivismo*.
 
 #### Autoconhecimento e Cuidado — código Canvas 32264
-Eu cursei esta disciplina com a Profa. Dra. Regina Maria Machado.
+Professoras: Marcia Terezinha de Oliveira e Solange Fernandes
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - BOFF, Leonardo. *Saber cuidar: ética do humano — compaixão pela terra*. Petrópolis: Vozes, 2017.
@@ -88,7 +92,9 @@ Eu cursei esta disciplina com a Profa. Dra. Regina Maria Machado.
 - RODRIGUES, José Carlos. *Rituais de sofrimento*. Rio de Janeiro: FGV, 2011.
 
 #### Competências Digitais e Criatividade — código Canvas 32259
-Eu cursei esta disciplina com o Prof. Dr. Alexandre Prusch Züge.
+Professora: Claudete Maria Zaclikevic
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - ALMEIDA, Fernando José de. *Educação e informática: os computadores na escola*. 5. ed. São Paulo: Cortez, 2012.
@@ -103,7 +109,9 @@ Eu cursei esta disciplina com o Prof. Dr. Alexandre Prusch Züge.
 - TAPSCOTT, Don. *A hora da geração digital*. Rio de Janeiro: Agir, 2010.
 
 #### Filosofia — código Canvas 32248
-Eu cursei esta disciplina com o Prof. Dr. Adriano Perin.
+Professor: Iziquel Antonio Radvanskei
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - ABBAGNANO, Nicola. *Dicionário de filosofia*. São Paulo: Martins Fontes, 2007.
@@ -118,7 +126,9 @@ Eu cursei esta disciplina com o Prof. Dr. Adriano Perin.
 - STÖRIG, Hans Joachim. *História geral da filosofia*. Petrópolis: Vozes, 2008.
 
 #### Matemática Essencial — código Canvas 32097
-Eu cursei esta disciplina com o Prof. Dr. Eduardo Quadros da Silva.
+Professor: Eduardo Quadros da Silva
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - IEZZI, Gelson; DOLCE, Osvaldo; DEGENSZAJN, David; PÉRIGO, Roberto; ALMEIDA, Nilze de. *Matemática: ciência e aplicações*. São Paulo: Saraiva, 2010.
@@ -133,7 +143,9 @@ Eu cursei esta disciplina com o Prof. Dr. Eduardo Quadros da Silva.
 - SOUZA, Joamir. *Novo olhar matemática*. São Paulo: FTD, 2010.
 
 #### Química Aplicada — código Canvas 32103
-Eu cursei esta disciplina com o Prof. Dr. Clayton Fernandes de Souza.
+Professor: Clayton Fernandes de Souza
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - ATKINS, Peter; JONES, Loretta. *Princípios de química: questionando a vida moderna e o meio ambiente*. Porto Alegre: Bookman, 2012.
@@ -148,7 +160,9 @@ Eu cursei esta disciplina com o Prof. Dr. Clayton Fernandes de Souza.
 - SHRIVER, Duward; ATKINS, Peter. *Química inorgânica*. Porto Alegre: Bookman, 2008.
 
 #### Resolução de Problemas de Física — código Canvas 32479
-Eu cursei esta disciplina com o Prof. Dr. Edival de Morais.
+Professor: Edival Martins dos Santos
+
+Eu cursei esta disciplina no 1º período.
 
 **Literatura básica**
 - HEWITT, Paul G. *Fundamentos de física conceitual*. Porto Alegre: Bookman, 2009.
@@ -186,7 +200,7 @@ Eu cursei esta disciplina no 2º período.
 - Práxis Educacional. Vitória da Conquista: UESB, 2005.
 
 #### Estatística Descritiva e Inferencial — código Canvas 40710
-Professor: Celso Garcia
+Professor: Mozart Goncalves
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -203,7 +217,7 @@ Eu cursei esta disciplina no 2º período.
 - MOORE, David S. *A estatística básica e sua prática*. Rio de Janeiro: LTC, 2000.
 
 #### Ética — código Canvas 40735
-Professor: Leo Peruzzo Júnior
+Professor: Rodrigo Alvarenga
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -221,7 +235,7 @@ Eu cursei esta disciplina no 2º período.
 - SGANZERLA, Anor et al. *Ética em movimento*. São Paulo: Paulus.
 
 #### Geometria Analítica — código Canvas 40701
-Professora: Ana Paula Jahn
+Professor: Edival Martins dos Santos
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -238,7 +252,7 @@ Eu cursei esta disciplina no 2º período.
 - RIGHETTO, Armando. *Vetores e geometria analítica*. São Paulo: IBLC, 1982.
 
 #### Introdução à Física Experimental — código Canvas 40459
-Professor: Carlos Alberto Vasconcelos Bezerra
+Professores: Angela Cristina Cararo e Edival Martins dos Santos
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -255,7 +269,7 @@ Eu cursei esta disciplina no 2º período.
 - BRITO CRUZ, Carlos H. de et al. *Guia para física experimental: caderno de laboratório, gráficos e erros*.
 
 #### Laboratório de Práticas Docentes: Competências e Habilidades BNCC — GRAD_489786
-Professora: Márcia Maria Fernandes de Oliveira
+Professor: Otto Henrique Martins da Silva
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -272,7 +286,7 @@ Eu cursei esta disciplina no 2º período.
 - PERRENOUD, Philippe. *Construir as competências desde a escola*. Porto Alegre: ArtMed, 1999.
 
 #### Laboratório de Práticas Docentes: Metodologias para a Aprendizagem Ativa — GRAD_489787
-Professora: Claudete Marlene Cargnin
+Professora: Claudete Maria Zaclikevic
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -289,7 +303,7 @@ Eu cursei esta disciplina no 2º período.
 - VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
 
 #### Leitura e Escrita Acadêmica — GRAD_527134
-Professor: equipe docente da disciplina (EaD)
+Professores: Marcos Teixeira de Souza e Waleria Adriana Goncalez Cecilio
 Semestre: 2024/2
 Eu cursei esta disciplina no 2º período.
 
@@ -326,7 +340,7 @@ Eu cursei esta disciplina no 2º período.
 ### 2025/1 — 3º período
 
 #### Análise Combinatória e Probabilidade — GRAD_574623
-Professor: Celso Garcia
+Professor: Mozart Goncalves
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -343,7 +357,7 @@ Eu cursei esta disciplina no 3º período.
 - SPIEGEL, Murray R. *Probabilidade e estatística*. São Paulo: Makron, 1978.
 
 #### Geometria Euclidiana — EMA127A / GRAD_574618
-Professora: Claudete Marlene Cargnin
+Professor: Eduardo Quadros da Silva
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -360,7 +374,7 @@ Eu cursei esta disciplina no 3º período.
 - WAGNER, Eduardo. *Construções geométricas*. Rio de Janeiro: SBM, 2007.
 
 #### História e Cultura Africana, Afro-Brasileira e Indígena — GRAD_574652
-Professora: Mariana Corção
+Professora: Mariana Corcao
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -377,7 +391,7 @@ Eu cursei esta disciplina no 3º período.
 - MBEMBE, Achille. *Crítica da razão negra*. São Paulo: N-1, 2018.
 
 #### Liderança e Gestão de Problemas Sociais — GRAD_574655
-Professora: Andréa Marília de Souza Pinto
+Professora: Denise Ratmann Arruda Colin
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -394,7 +408,7 @@ Eu cursei esta disciplina no 3º período.
 - SENGE, Peter M. *A quinta disciplina*. Rio de Janeiro: BestSeller, 2013.
 
 #### Metodologia do Ensino de Matemática — GRAD_574617
-Professora: Claudete Marlene Cargnin
+Professor: Eduardo Quadros da Silva
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -411,7 +425,7 @@ Eu cursei esta disciplina no 3º período.
 - SMOLE, Kátia Stocco; DINIZ, Maria Ignez. *Ler, escrever e resolver problemas*. Porto Alegre: ArtMed, 2001.
 
 #### Pensamento Computacional — GRAD_574624
-Professor: Celso Garcia
+Professor: Mozart Goncalves
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -428,7 +442,7 @@ Eu cursei esta disciplina no 3º período.
 - FORBELLONE, André Luiz Villar; EBERSPÄCHER, Henri Frederico. *Lógica de programação*. São Paulo: Pearson, 2005.
 
 #### Projeto STEAM — GRAD_574622
-Professor: Edival de Morais
+Professora: Angela Cristina Cararo
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -445,7 +459,7 @@ Eu cursei esta disciplina no 3º período.
 - VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
 
 #### Responsabilidade Socioambiental — GRAD_574653
-Professora: Denise Maria Mansani Wolf
+Professora: Raquel Panke
 Semestre: 2025/1
 Eu cursei esta disciplina no 3º período.
 
@@ -465,7 +479,7 @@ Eu cursei esta disciplina no 3º período.
 ### 2025/2 — 4º período
 
 #### Álgebra Linear — GRAD_644180
-Professor: Mozart Gonçalves
+Professor: Mozart Goncalves
 Semestre: 2025/2
 Eu cursei esta disciplina no 4º período.
 
@@ -499,7 +513,7 @@ Eu cursei esta disciplina no 4º período.
 - SWOKOWSKI, Earl W. *Cálculo com geometria analítica*. São Paulo: Makron, 1994. v. 1.
 
 #### Didática — GRAD_639643
-Professora: Maria Angélica Pinto Nunes Pizani
+Professora: Claudete Maria Zaclikevic
 Semestre: 2025/2
 Eu cursei esta disciplina no 4º período.
 
@@ -516,7 +530,7 @@ Eu cursei esta disciplina no 4º período.
 - ZABALA, Antoni. *A prática educativa: como ensinar*. Porto Alegre: ArtMed, 1998.
 
 #### Fundamentos Filosóficos, Históricos e Sociológicos da Educação — GRAD_639647
-Professor: Tiago Costa Sanches
+Professora: Sandra Maria Mattar Diaz
 Semestre: 2025/2
 Eu cursei esta disciplina no 4º período.
 
@@ -533,7 +547,7 @@ Eu cursei esta disciplina no 4º período.
 - MANACORDA, Mario Alighiero. *História da educação*. São Paulo: Cortez, 1995.
 
 #### Física Básica I — GRAD_642695
-Professor: Edival de Morais
+Professora: Angela Cristina Cararo
 Semestre: 2025/2
 Eu cursei esta disciplina no 4º período.
 
@@ -550,7 +564,7 @@ Eu cursei esta disciplina no 4º período.
 - SERWAY, Raymond A.; JEWETT, John W. *Princípios de física*. São Paulo: Cengage, 2014. v. 1.
 
 #### Laboratório de Prática Docente: Pesquisa Educacional — GRAD_639648
-Professor: Everson Manjinski
+Professor: Everson Luiz Oliveira Motta
 Semestre: 2025/2
 Eu cursei esta disciplina no 4º período.
 
@@ -567,7 +581,7 @@ Eu cursei esta disciplina no 4º período.
 - THIOLLENT, Michel. *Metodologia da pesquisa-ação*. São Paulo: Cortez, 2011.
 
 #### Teologia e Sociedade — GRAD_644701
-Professor: Marcelo Luiz Pelizzoli
+Professora: Ana Beatriz Dias Pinto
 Semestre: 2025/2
 Eu cursei esta disciplina no 4º período.
 
@@ -604,7 +618,7 @@ Eu cursei esta disciplina no 4º período.
 ### 2026/1 — 5º período
 
 #### Cálculo de Várias Variáveis — GRAD_695779
-Professor: Mozart Gonçalves
+Professor: Mozart Goncalves
 Semestre: 2026/1
 Eu cursei esta disciplina no 5º período.
 
@@ -638,7 +652,7 @@ Eu cursei esta disciplina no 5º período.
 - SIMMONS, George F. *Equações diferenciais: teoria, técnica e prática*. São Paulo: McGraw-Hill, 2008.
 
 #### Estágio Curricular Supervisionado I — GRAD_695822
-Professora: Claudete Marlene Cargnin
+Professores: Mozart Goncalves e Ricardo Padilha Vianna Filho
 Semestre: 2026/1
 Eu cursei esta disciplina no 5º período.
 
@@ -655,7 +669,7 @@ Eu cursei esta disciplina no 5º período.
 - ZABALA, Antoni. *A prática educativa: como ensinar*. Porto Alegre: ArtMed, 1998.
 
 #### Física Básica II — GRAD_695428
-Professor: Edival de Morais
+Professora: Angela Cristina Cararo
 Semestre: 2026/1
 Eu cursei esta disciplina no 5º período.
 
@@ -672,7 +686,7 @@ Eu cursei esta disciplina no 5º período.
 - SERWAY, Raymond A.; JEWETT, John W. *Princípios de física*. São Paulo: Cengage, 2014. v. 2.
 
 #### Fundamentos de Aritmética — GRAD_701179
-Professor: Mozart Gonçalves
+Professor: Cristian Schmidt
 Semestre: 2026/1
 Eu cursei esta disciplina no 5º período.
 
@@ -689,7 +703,7 @@ Eu cursei esta disciplina no 5º período.
 - SANTOS, José Plínio de Oliveira. *Introdução à teoria dos números*. Rio de Janeiro: IMPA, 2009.
 
 #### Laboratório de Prática Docente: Material Didático, Instrumentalização e Recursos Educacional — GRAD_695343
-Professora: Maria Angélica Pinto Nunes Pizani
+Professor: Otto Henrique Martins da Silva
 Semestre: 2026/1
 Eu cursei esta disciplina no 5º período.
 
@@ -706,7 +720,7 @@ Eu cursei esta disciplina no 5º período.
 - VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
 
 #### Políticas Educacionais e Gestão Escolar — GRAD_695341
-Professor: Tiago Costa Sanches
+Professor: Everson Luiz Oliveira Motta
 Semestre: 2026/1
 Eu cursei esta disciplina no 5º período.
 
@@ -726,7 +740,7 @@ Eu cursei esta disciplina no 5º período.
 ### 2026/2 — 6º período
 
 #### Cálculo Vetorial — GRAD_735483
-Professor: Celso Garcia
+Professor: Mozart Goncalves
 Semestre: 2026/2
 Eu cursei esta disciplina no 6º período.
 
@@ -743,7 +757,7 @@ Eu cursei esta disciplina no 6º período.
 - SWOKOWSKI, Earl W. *Cálculo com geometria analítica*. São Paulo: Makron, 1994. v. 2.
 
 #### Direitos Humanos — GRAD_737547
-Professor: Leo Peruzzo Júnior
+Professora: Solange Fernandes
 Semestre: 2026/2
 Eu cursei esta disciplina no 6º período.
 
@@ -760,7 +774,7 @@ Eu cursei esta disciplina no 6º período.
 - SANTOS, Boaventura de Sousa. *Se Deus fosse um ativista dos direitos humanos*. São Paulo: Cortez, 2013.
 
 #### Estágio Curricular Supervisionado II — GRAD_737548
-Professora: Claudete Marlene Cargnin
+Professores: Clayton Fernandes de Souza e Mozart Goncalves
 Semestre: 2026/2
 Eu cursei esta disciplina no 6º período.
 
@@ -777,7 +791,7 @@ Eu cursei esta disciplina no 6º período.
 - ZABALA, Antoni. *A prática educativa: como ensinar*. Porto Alegre: ArtMed, 1998.
 
 #### Física Básica III — GRAD_735481
-Professor: Edival de Morais
+Professora: Angela Cristina Cararo
 Semestre: 2026/2
 Eu cursei esta disciplina no 6º período.
 
@@ -794,7 +808,7 @@ Eu cursei esta disciplina no 6º período.
 - SERWAY, Raymond A.; JEWETT, John W. *Princípios de física*. São Paulo: Cengage, 2014. v. 3.
 
 #### Laboratório de Prática Docente: Abordagens e Metodologias Contemporâneas do Ensino — GRAD_737549
-Professora: Maria Angélica Pinto Nunes Pizani
+Professor: Otto Henrique Martins da Silva
 Semestre: 2026/2
 Eu cursei esta disciplina no 6º período.
 
@@ -811,7 +825,7 @@ Eu cursei esta disciplina no 6º período.
 - VALENTE, José Armando. *Educação a distância: uma oportunidade para mudança no ensino*. Campinas: NIED/Unicamp, 1999.
 
 #### Relações e Funções — GRAD_736997
-Professor: Mozart Gonçalves
+Professor: Cristian Schmidt
 Semestre: 2026/2
 Eu cursei esta disciplina no 6º período.
 
