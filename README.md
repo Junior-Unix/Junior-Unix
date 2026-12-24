@@ -97,16 +97,6 @@ Em cada matéria, junto os livros da minha biblioteca que fazem sentido para o a
 }
 ```
 
-```text
-       .-========-.
-     /   .--.       \
-    |   (    )       |
- ---|    '--'        |---
-    |                |
-     \              /
-       '-========-'
-```
-
 ### Cadernos
 Meus cadernos resolvidos da PUCPR, para consulta e download: [Cadernos PUCPR](https://1drv.ms/f/c/ee73e918ed2e7285/IgDJ6WrXdLybT60cdQpsQSAsATibhKV6NloStUU_PEppzvA)
 
