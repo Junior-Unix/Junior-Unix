@@ -38,6 +38,10 @@ Cartão de estatísticas servido em C no Azure — em implantação.
 
 ![Nelson Leme — GitHub](https://miniature-waddle-4vprvrvqvvv276w4-8080.app.github.dev/)
 
+### Biblioteca / Bibliothek
+
+📚 [BIBLIOTECA.md](BIBLIOTECA.md) — catálogo dos livros da minha biblioteca. São os livros da minha biblioteca, não arquivos para baixar.
+
 ### Minha literatura
 - 📚 **Cálculo** — Apostol (vol. I e II), Leithold (vol. 1 e 2), Stewart
 - 📚 **Análise** — Demidovich, *Problemas e Exercícios de Análise Matemática*; Elon Lages Lima, *Curso de Análise*
