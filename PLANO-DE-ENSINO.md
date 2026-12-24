@@ -4,7 +4,7 @@ Eu, Nelson Leme, registro aqui as disciplinas curriculares que cursei na Licenci
 
 ## 2024/1 — 1º período
 
-### Aprendizagem e Cognição
+### Aprendizagem e Cognição — código Canvas 32254
 Eu cursei esta disciplina com a Profa. Dra. Thalita Folmann da Silva.
 
 **Literatura básica**
@@ -20,7 +20,7 @@ Eu cursei esta disciplina com a Profa. Dra. Thalita Folmann da Silva.
 - PELIZZARI, A. et al. Teoria da aprendizagem significativa.
 - PILETTI, Nelson; ROSSATO, Solange Marques. *Psicologia da aprendizagem: da teoria do condicionamento ao construtivismo*.
 
-### Autoconhecimento e Cuidado
+### Autoconhecimento e Cuidado — código Canvas 32264
 Eu cursei esta disciplina com a Profa. Dra. Regina Maria Machado.
 
 **Literatura básica**
@@ -34,7 +34,7 @@ Eu cursei esta disciplina com a Profa. Dra. Regina Maria Machado.
 - MARCONDES FILHO, Ciro. *O rosto e a máquina: o fenômeno da comunicação visto pelos ângulos humano, medial e tecnológico*. São Paulo: Paulus, 2013.
 - RODRIGUES, José Carlos. *Rituais de sofrimento*. Rio de Janeiro: FGV, 2011.
 
-### Competências Digitais e Criatividade
+### Competências Digitais e Criatividade — código Canvas 32259
 Eu cursei esta disciplina com o Prof. Dr. Alexandre Prusch Züge.
 
 **Literatura básica**
@@ -49,7 +49,7 @@ Eu cursei esta disciplina com o Prof. Dr. Alexandre Prusch Züge.
 - SANTAELLA, Lucia. *Comunicação ubíqua: repercussões na cultura e na educação*. São Paulo: Paulus, 2013.
 - TAPSCOTT, Don. *A hora da geração digital*. Rio de Janeiro: Agir, 2010.
 
-### Filosofia
+### Filosofia — código Canvas 32248
 Eu cursei esta disciplina com o Prof. Dr. Adriano Perin.
 
 **Literatura básica**
@@ -64,7 +64,7 @@ Eu cursei esta disciplina com o Prof. Dr. Adriano Perin.
 - RUSSELL, Bertrand. *História do pensamento ocidental*. Rio de Janeiro: Ediouro, 2002.
 - STÖRIG, Hans Joachim. *História geral da filosofia*. Petrópolis: Vozes, 2008.
 
-### Matemática Essencial
+### Matemática Essencial — código Canvas 32097
 Eu cursei esta disciplina com o Prof. Dr. Eduardo Quadros da Silva.
 
 **Literatura básica**
@@ -79,7 +79,7 @@ Eu cursei esta disciplina com o Prof. Dr. Eduardo Quadros da Silva.
 - LIMA, Elon Lages et al. *A matemática do ensino médio*. Rio de Janeiro: SBM, 2006.
 - SOUZA, Joamir. *Novo olhar matemática*. São Paulo: FTD, 2010.
 
-### Química Aplicada
+### Química Aplicada — código Canvas 32103
 Eu cursei esta disciplina com o Prof. Dr. Clayton Fernandes de Souza.
 
 **Literatura básica**
@@ -94,7 +94,7 @@ Eu cursei esta disciplina com o Prof. Dr. Clayton Fernandes de Souza.
 - MAHAN, Bruce M.; MYERS, Rollie J. *Química: um curso universitário*. São Paulo: Edgard Blücher, 1995.
 - SHRIVER, Duward; ATKINS, Peter. *Química inorgânica*. Porto Alegre: Bookman, 2008.
 
-### Resolução de Problemas de Física
+### Resolução de Problemas de Física — código Canvas 32479
 Eu cursei esta disciplina com o Prof. Dr. Edival de Morais.
 
 **Literatura básica**
